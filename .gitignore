@@ -1,0 +1,6 @@
+echo "target/
+Cargo.lock
+.env
+*.swp
+*.swo
+*~" > .gitignore
